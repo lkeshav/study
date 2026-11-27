@@ -11,6 +11,7 @@ A modern, stress-free academic planning platform that helps students plan their 
 - 📈 **Progress Tracking** - Subject-wise progress charts and statistics
 - 🔥 **Study Streaks** - Track consistency and maintain motivation
 - 🎨 **Calming Design** - Minimalist interface with soft colors and smooth animations
+- 🤖 **AI-Powered Features** - Gemini integration for smart task suggestions, auto-generated descriptions, and subject recommendations
 
 ## Tech Stack
 
@@ -22,6 +23,7 @@ A modern, stress-free academic planning platform that helps students plan their 
 - **Database**: PostgreSQL with Prisma ORM
 - **Authentication**: NextAuth.js (Email, Google, GitHub)
 - **State Management**: Zustand, TanStack Query
+- **AI Integration**: Google Gemini Pro API
 
 ## Getting Started
 
@@ -58,7 +60,17 @@ GOOGLE_CLIENT_ID=""
 GOOGLE_CLIENT_SECRET=""
 GITHUB_CLIENT_ID=""
 GITHUB_CLIENT_SECRET=""
+GEMINI_API_KEY="your-gemini-api-key-here"
 ```
+
+### Getting a Gemini API Key
+
+1. Visit [Google AI Studio](https://makersuite.google.com/app/apikey)
+2. Sign in with your Google account
+3. Click "Create API Key"
+4. Copy the API key and add it to your `.env` file as `GEMINI_API_KEY`
+
+**Note**: The app will work without the Gemini API key, but AI features will be disabled.
 
 4. Set up the database:
 ```bash
@@ -121,6 +133,11 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 - Color-coded subjects
 - Priority levels
 - Task completion tracking
+- **AI Features**:
+  - Smart task title suggestions based on selected subject
+  - Auto-generated task descriptions
+  - AI-powered subject name suggestions
+  - Inline forms (no popups) for better UX
 
 ### Pomodoro Timer
 - 25-minute work sessions
